@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f8fa;
+  --surface: #ffffff;
+  --foreground: #1b1f24;
+  --muted: #4a5360;
+  --border: #d5dae1;
+  --accent: #005eb8;
+  --accent-contrast: #ffffff;
+  --good: #1d6b35;
+  --warn: #8a5300;
+  --bad: #a51c1c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #111418;
+    --surface: #1a1f25;
+    --foreground: #e8ebef;
+    --muted: #aab3bf;
+    --border: #39414b;
+    --accent: #7db8ff;
+    --accent-contrast: #0b1520;
+    --good: #7fd69a;
+    --warn: #f0b860;
+    --bad: #ff9a9a;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-contrast: var(--accent-contrast);
+  --color-good: var(--good);
+  --color-warn: var(--warn);
+  --color-bad: var(--bad);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic", Tahoma, sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
