@@ -1,5 +1,7 @@
 # Northbridge Health Assistant
 
+[![CI](https://github.com/gaizka-allende/ai-care-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/gaizka-allende/ai-care-assistant/actions/workflows/ci.yml)
+
 An AI assistant for a **fictional** community health centre. It answers patients' administrative questions (opening hours, repeat prescriptions, test results, accessibility) **only from the clinic's own documents**, shows the exact passages each answer relies on, and sends doubtful answers to a human review queue.
 
 It's a portfolio project about the parts of an AI feature that matter in a regulated setting such as healthcare or government: grounding, transparency, human oversight, accessibility, and tests that prove all of it.
